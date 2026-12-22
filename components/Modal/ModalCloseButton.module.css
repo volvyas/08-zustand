@@ -1,0 +1,31 @@
+.closeButton {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1;
+  color: #6c757d;
+  background-color: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.closeButton:hover {
+  color: #212529;
+  background-color: #f1f3f5;
+}
+
+.closeButton:focus-visible {
+  outline: 2px solid #0d6efd;
+  outline-offset: 2px;
+}
